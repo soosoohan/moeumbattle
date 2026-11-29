@@ -122,11 +122,27 @@ margin-bottom: 20px; }
 .consonant-title { text-align:center; font-weight:600; color:#4A628A; margin-bottom:15px; }
 .consonant-grid { display:grid; grid-template-columns: repeat(7,1fr); gap:10px; max-width:600px; margin:0 auto; }
 .consonant-btn {
-  width:100%; aspect-ratio:1; font-size:1.4em; font-weight:bold; border-radius:8px; border:2px solid; cursor:pointer; transition:all .2s;
+width: 60px;
+height: 60px;
+font-size: 1.4em;
+font-weight: bold;
+border-radius: 8px;
+border: 2px solid #145454;
+cursor: pointer;
+transition: all 0.2s;
+color: #145454;
 }
-.consonant-btn.available { background: linear-gradient(135deg,#B9E5E8,#DFF2EB); color:#4A628A; }
-.consonant-btn.available:hover { background: linear-gradient(135deg,#7AB2D3,#B9E5E8); color:white; transform:translateY(-2px); }
-.consonant-btn.used { background:#e0e0e0; color:#aaa; border-color:#ccc; cursor:not-allowed; }
+
+.consonant-btn.available {
+background:#f0fcfc;
+}
+
+.consonant-btn.available:hover {
+background: #f0fcfc;
+transform: translateY(-2px);
+}
+
+.consonant-btn.correct { background:#e0e0e0; color:#aaa; border-color:#ccc; cursor:not-allowed; }
 
 .control-section { text-align:center; }
 .action-btn {
