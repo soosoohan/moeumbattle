@@ -31,8 +31,10 @@ body {
   background: #145454;
   min-height: 100vh;
   padding: 20px;
+  max-width: 800px;
+  width: 100% ;
 }
-.container { max-width: 900px; margin: 0 auto; }
+.container { max-width: 800px; margin: 0 auto; }
 
 .toolbar {
   position: relative;
@@ -75,6 +77,11 @@ body {
 }
 .round-display { font-size:1.2em; font-weight:bold; color:#4A628A; }
 .score-display { font-size:1.2em; font-weight:bold; color:#e386c7; }
+.consonant-grid {
+display: grid;
+grid-template-columns: repeat(7, 1fr);
+gap: 10px;
+}
 
 .battle-container {
   display:flex;
